@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Earnbread</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <section class="flex">
+            <a href="home.html" class="logo" style="font-size: 3.5rem;">
+                Earnbread
+            </a>
+            <nav class="navbar">
+                <a href="index.html">Home</a>
+                <a href="about.html" target="_blank">About Us</a>
+                <a href="jobs.html" target="_blank">Jobs</a>
+                <a href="employers-login.php" target="_blank">Employers</a>
+                <a href="jobers-login.php" target="_blank">Login</a>
+                <a href="jobers-signup.php" target="_blank">Signup</a>
+            </nav>
+
+            <div class="menu-container">
+                <div class="hamburger-menu" onclick="toggleMenu()">
+                    ☰
+                </div>
+                <ul class="menu-list" id="menuList">
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="admin-login.php">Admin</a></li>
+                </ul>
+            </div>
+        </section>
+    </header>
+
+    <!-- About Us Content Section -->
+    <section class="about-section" style="padding: 5rem 2rem; background-color: #fff;">
+        <div class="container" style="max-width: 1200px; margin: 0 auto;">
+            <h1 style="font-size: 3.5rem; color: #3a5a40; text-align: center; margin-bottom: 3rem;">About Earnbread</h1>
+            
+            <div class="about-content" style="display: flex; flex-wrap: wrap; gap: 3rem; align-items: center; margin-bottom: 4rem;">
+                <div class="about-text" style="flex: 1; min-width: 300px;">
+                    <h2 style="font-size: 2.5rem; color: #2c3e50; margin-bottom: 1.5rem;">Our Story</h2>
+                    <p style="font-size: 1.6rem; line-height: 1.6; color: #555; margin-bottom: 1.5rem;">
+                        Founded in 2025, Earnbread was born out of a simple idea: to create a platform that helps people "earn their bread" by connecting talented job seekers with reputable employers. We believe everyone deserves meaningful employment that aligns with their skills and aspirations.
+                    </p>
+                    <p style="font-size: 1.6rem; line-height: 1.6; color: #555;">
+                        What started as a small project has grown into a comprehensive job portal serving thousands of users across multiple industries. Our name reflects our commitment to helping you earn your livelihood while doing work you love.
+                    </p>
+                </div>
+                <div class="about-image" style="flex: 1; min-width: 300px; text-align: center;">
+                    <img src="about-image.jpg" alt="Team working together" style="max-width: 100%; border-radius: 1rem; box-shadow: 0 .5rem 1rem rgba(0,0,0,.1);">
+                </div>
+            </div>
+
+            <div class="mission-values" style="background-color: #f9f9f9; padding: 3rem; border-radius: 1rem; margin-bottom: 4rem;">
+                <h2 style="font-size: 2.5rem; color: #2c3e50; text-align: center; margin-bottom: 3rem;">Our Mission & Values</h2>
+                
+                <div class="values-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem;">
+                    <div class="value-card" style="background-color: #fff; padding: 2rem; border-radius: .5rem; box-shadow: 0 .3rem .5rem rgba(0,0,0,.05);">
+                        <h3 style="font-size: 2rem; color: #3a5a40; margin-bottom: 1rem;">Empowerment</h3>
+                        <p style="font-size: 1.5rem; color: #666;">We empower job seekers to take control of their careers and employers to find the perfect talent.</p>
+                    </div>
+                    <div class="value-card" style="background-color: #fff; padding: 2rem; border-radius: .5rem; box-shadow: 0 .3rem .5rem rgba(0,0,0,.05);">
+                        <h3 style="font-size: 2rem; color: #3a5a40; margin-bottom: 1rem;">Transparency</h3>
+                        <p style="font-size: 1.5rem; color: #666;">We believe in clear, honest communication between all parties in the hiring process.</p>
+                    </div>
+                    <div class="value-card" style="background-color: #fff; padding: 2rem; border-radius: .5rem; box-shadow: 0 .3rem .5rem rgba(0,0,0,.05);">
+                        <h3 style="font-size: 2rem; color: #3a5a40; margin-bottom: 1rem;">Quality</h3>
+                        <p style="font-size: 1.5rem; color: #666;">We maintain high standards for both job listings and candidate profiles.</p>
+                    </div>
+                    <div class="value-card" style="background-color: #fff; padding: 2rem; border-radius: .5rem; box-shadow: 0 .3rem .5rem rgba(0,0,0,.05);">
+                        <h3 style="font-size: 2rem; color: #3a5a40; margin-bottom: 1rem;">Innovation</h3>
+                        <p style="font-size: 1.5rem; color: #666;">We continuously improve our platform to better serve our users' evolving needs.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="team-section" style="margin-bottom: 4rem;">
+                <h2 style="font-size: 2.5rem; color: #2c3e50; text-align: center; margin-bottom: 3rem;">Meet Our Team</h2>
+                
+                <div class="team-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 3rem;">
+                    <div class="team-member" style="text-align: center;">
+                        <div class="member-image" style="width: 150px; height: 150px; margin: 0 auto 1.5rem; border-radius: 50%; overflow: hidden; background-color: #eee; display: flex; align-items: center; justify-content: center;">
+                            <span style="font-size: 4rem; color: #777;">👨‍💼</span>
+                        </div>
+                        <h3 style="font-size: 1.8rem; color: #3a5a40; margin-bottom: .5rem;">Sadia Reza</h3>
+                        <p style="font-size: 1.4rem; color: #777;">Founder & CEO</p>
+                    </div>
+                    <div class="team-member" style="text-align: center;">
+                        <div class="member-image" style="width: 150px; height: 150px; margin: 0 auto 1.5rem; border-radius: 50%; overflow: hidden; background-color: #eee; display: flex; align-items: center; justify-content: center;">
+                            <span style="font-size: 4rem; color: #777;">👩‍💼</span>
+                        </div>
+                        <h3 style="font-size: 1.8rem; color: #3a5a40; margin-bottom: .5rem;">Umme Jahara Simki</h3>
+                        <p style="font-size: 1.4rem; color: #777;">CTO</p>
+                    </div>
+                    <div class="team-member" style="text-align: center;">
+                        <div class="member-image" style="width: 150px; height: 150px; margin: 0 auto 1.5rem; border-radius: 50%; overflow: hidden; background-color: #eee; display: flex; align-items: center; justify-content: center;">
+                            <span style="font-size: 4rem; color: #777;">👨‍💻</span>
+                        </div>
+                        <h3 style="font-size: 1.8rem; color: #3a5a40; margin-bottom: .5rem;">Nawsheen Sadia</h3>
+                        <p style="font-size: 1.4rem; color: #777;">Lead Developer</p>
+                    </div>
+                    
+                </div>
+            </div>
+
+            <div class="stats-section" style="background-color: #3a5a40; padding: 3rem; border-radius: 1rem; color: #fff; text-align: center;">
+                <h2 style="font-size: 2.5rem; margin-bottom: 3rem;">By The Numbers</h2>
+                
+                <div class="stats-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 2rem;">
+                    <div class="stat-item">
+                        <div style="font-size: 3.5rem; font-weight: bold; margin-bottom: .5rem;">10,000+</div>
+                        <p style="font-size: 1.6rem;">Job Seekers</p>
+                    </div>
+                    <div class="stat-item">
+                        <div style="font-size: 3.5rem; font-weight: bold; margin-bottom: .5rem;">500+</div>
+                        <p style="font-size: 1.6rem;">Employers</p>
+                    </div>
+                    <div class="stat-item">
+                        <div style="font-size: 3.5rem; font-weight: bold; margin-bottom: .5rem;">2,000+</div>
+                        <p style="font-size: 1.6rem;">Jobs Posted</p>
+                    </div>
+                    <div class="stat-item">
+                        <div style="font-size: 3.5rem; font-weight: bold; margin-bottom: .5rem;">85%</div>
+                        <p style="font-size: 1.6rem;">Success Rate</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <section class="grid">
+            <div class="box">
+                <h3>Quick links</h3>
+                <a href="home.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="jobs.html">Jobs</a>
+            </div>
+            <div class="box">
+                <h3>Extra links</h3>
+                <a href="employers-login.php">Employers</a>
+                <a href="jobers-login.php">Login</a>
+                <a href="jobers-signup.php">Signup</a>
+                <a href="#">Post Job</a>
+            </div>
+        </section>
+        <div class="credit">
+            &copy; copyright @2025 by <span>Pookie</span> | all rights reserved!
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

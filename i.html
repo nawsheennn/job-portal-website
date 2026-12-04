@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+
+    <link rel="stylesheet" href="style.css">
+    
+
+</head>
+<body>
+    <header class="header">
+        <section class="flex">
+            <a href="home.html" class="logo" style="font-size: 3.5rem;">
+                Earnbread
+            </a>
+            <nav class="navbar">
+                <a href="index.html">Home</a>
+                <a href="about.html" target="_blank">About Us</a>
+                <a href="jobs.html" target="_blank">Jobs</a>
+                <a href="employers-login.php" target="_blank">Employers</a>
+                <a href="jobers-login.php" target="_blank">Login</a>
+                <a href="jobers-signup.php" target="_blank">Signup</a>
+            </nav>
+
+            <div class="menu-container">
+                <div class="hamburger-menu" onclick="toggleMenu()">
+                    ☰
+                </div>
+                <ul class="menu-list" id="menuList">
+                    <li><a href="contact-us.php">Contact Us</a></li>
+                    <li><a href="help_center.php">Help Center</a></li>
+                    <li><a href="admin-login.php">Admin</a></li>
+
+                </ul>
+            </div>
+            <!-- <a href="employers-login.html" class="btn" style="margin-top: 0;" target="_blank">Post Job</a> -->
+        </section>
+    </header>
+    <!-- main section starts here -->
+
+
+
+    <div class="account-form-container">
+        <section class="account-form">
+            <form action="search.php" method="GET">
+                <h3>Search Jobs by Title, Company, or Location</h3>
+                <input type="text" name="query" required placeholder="Enter job title, company, or location" class="input">
+                <input type="submit" value="Search" class="btn">
+            </form>
+        </section>
+    </div>
+    
+
+
+    <!-- ends here -->
+
+    <footer class="footer">
+        <section class="grid">
+            <div class="box">
+                <h3>
+                    Quick links
+                </h3>
+                <a href="home.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="jobs.html">Jobs</a>
+               
+            </div>
+            <div class="box">
+                <h3>Extra links</h3>
+            <a href="employers-login.php">Employers</a>
+            <a href="jobers-login.php">Login</a>
+            <a href="jobers-signup.php">Signup</a>
+            <a href="post_a_job.php">Post Job</a>
+        </div>
+        </section>
+        <div class="credit">
+            &copy; copyright @2025 by <span>Pookie</span> | all rights reserved!
+        </div>
+    </footer>
+
+<script src="script.js">
+ </script> 
+
+</body>
+</html>
